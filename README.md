@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة jenchad_guard للغة APL
 
 مكتبة vibe_tools للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vibe_tools`.
